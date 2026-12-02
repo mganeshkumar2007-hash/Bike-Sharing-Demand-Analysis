@@ -1,0 +1,9 @@
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+streamlit
+plotly
+joblib
+ucimlrepo
